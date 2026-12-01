@@ -1,0 +1,21 @@
+@keyframes pagein{from{opacity:0}}
+@keyframes draw{from{stroke-dashoffset:1}}
+@keyframes unfold{from{transform:scale(.3)}}
+@keyframes fillin{from{fill-opacity:0}}
+@keyframes ringin{from{opacity:0}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes twinkle{0%,100%{opacity:.15}50%{opacity:.9}}
+.flower,.ring,.petal{transform-origin:0 0}
+.flower{animation:spin 180s linear 7s infinite}
+.ln{fill:none;stroke-width:1;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0}
+.petal{animation:unfold 2.6s cubic-bezier(.2,.7,.2,1) var(--d) backwards}
+.petal .ln{animation:draw 2.8s ease-in-out calc(var(--d) - .3s) backwards}
+.petal .rd{stroke-width:.7;stroke-opacity:.55}
+.petal .pf{animation:fillin 2.2s ease calc(var(--d) + 1s) backwards}
+.ring{fill:none;stroke:#E9A4BD;stroke-opacity:.4;stroke-width:.9;stroke-dasharray:1 8;animation:ringin 2.5s ease 4.6s backwards,spin 120s linear 4.6s infinite}
+.ring.b{stroke-dasharray:36 150;animation:ringin 2.5s ease 4.8s backwards,spin 90s linear 4.8s infinite reverse}
+.core-ln{animation:draw 1.6s ease 4.2s backwards}
+.core-dot{animation:ringin 1.6s ease 5s backwards}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}

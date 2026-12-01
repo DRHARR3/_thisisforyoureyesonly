@@ -1,0 +1,10 @@
+.poem-wrap{position:relative;z-index:1;max-width:36rem;margin:0 auto;padding:2.5rem 1.5rem 5rem;text-align:center}
+.deco{display:block;margin:0 auto 1.4rem;opacity:.9}
+.poem-wrap h1{margin-bottom:3rem;font-size:clamp(2rem,6vw,3rem);font-style:italic;color:var(--blush)}
+.stanza{margin:0 0 2.8rem;font-family:var(--serif);font-size:clamp(1.25rem,3.8vw,1.6rem);line-height:1.8;color:var(--ivory)}
+.stanza.hide{opacity:0;transform:translateY(14px);transition:opacity 1.4s ease,transform 1.4s ease}
+.stanza.hide.in{opacity:1;transform:none}
+.end{margin:2rem 0 1.2rem;color:var(--rose);font-size:1.4rem}
+.home-link{display:inline-block;font-size:.85rem;letter-spacing:.04em;text-decoration:none;color:var(--blush);border-bottom:1px solid rgba(233,164,189,.4);padding-bottom:2px}
+.home-link:hover{border-color:var(--blush)}
+.poem-wrap{padding-bottom:max(5rem,calc(env(safe-area-inset-bottom) + 3rem))}
