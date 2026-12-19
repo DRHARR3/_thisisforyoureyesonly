@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#7A0000"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300;1,500&family=Pinyon+Script&display=swap" rel="stylesheet"><link rel="preload" href="assets/audio/les.mp3" as="audio"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/animations.css"><link rel="stylesheet" href="css/songs.css"><title>Songs that remind me of you</title></head>
+<body class="songs-page">
+<div class="card">
+<div id="sky" aria-hidden="true"></div>
+<header class="nav">
+  <a class="mark" href="index.html" data-fade aria-label="Home" href="index.html" data-fade aria-label="Home"><svg viewBox="-10 -10 20 20" width="22" height="22" aria-hidden="true"><g fill="none" stroke="#7A0000" stroke-width=".7"><path d="M0 0C-3-2-3-7 0-8C3-7 3-2 0 0Z" transform="rotate(0)"/><path d="M0 0C-3-2-3-7 0-8C3-7 3-2 0 0Z" transform="rotate(72)"/><path d="M0 0C-3-2-3-7 0-8C3-7 3-2 0 0Z" transform="rotate(144)"/><path d="M0 0C-3-2-3-7 0-8C3-7 3-2 0 0Z" transform="rotate(216)"/><path d="M0 0C-3-2-3-7 0-8C3-7 3-2 0 0Z" transform="rotate(288)"/></g></svg></a>
+  <nav><a href="poem.html" data-fade>a letter to you ✿</a>
+  <button id="music-toggle" class="music" type="button" aria-pressed="false"><span aria-hidden="true">♪</span> Music</button></nav>
+</header>
+<main class="songs">
+  <h1>the taste of death has never been so sweet,<span class="sc">even your silence echoes</span></h1>
+  <!-- To add a song link: replace href="#" on each record below with the song's URL. -->
+  <ul class="shelf">
+    <li><a class="rec" href="assets/audio/Ninety.mp3" target="_blank" rel="noopener" data-todo="song link 1" aria-label="Listen: SYRE, Jaden"><span class="disc" aria-hidden="true"></span><img class="cov" src="assets/img/cover1.jpg" alt="Album cover: SYRE" style="object-position:50% 50%" loading="lazy" decoding="async"></a><p class="cap"><b>SYRE</b><br>Jaden</p></li>
+    <li><a class="rec" href="assets/audio/The feeling.mp3" target="_blank" rel="noopener" data-todo="song link 2" aria-label="Listen: your song here, add title + artist"><span class="disc" aria-hidden="true"></span><img class="cov" src="assets/img/cover2.jpg" alt="Album cover: your song here" style="object-position:50% 50%" loading="lazy" decoding="async"></a><p class="cap"><b>your song here</b><br>add title + artist</p></li>
+    <li><a class="rec" href="assets/audio/Do I wanna know.mp3" target="_blank" rel="noopener" data-todo="song link 3" aria-label="Listen: AM, Arctic Monkeys"><span class="disc" aria-hidden="true"></span><img class="cov" src="assets/img/cover3.jpg" alt="Album cover: AM" style="object-position:50% 50%" loading="lazy" decoding="async"></a><p class="cap"><b>AM</b><br>Arctic Monkeys</p></li>
+      <li><a class="rec" href="assets/audio/Love In The Sky.mp3" target="_blank" rel="noopener" data-todo="song link 4" aria-label="Listen: Kiss Land, The Weeknd"><span class="disc" aria-hidden="true"></span><img class="cov" src="assets/img/cover4.jpg" alt="Album cover: Kiss Land" style="object-position:12% 50%" loading="lazy" decoding="async"></a><p class="cap"><b>Kiss Land</b><br>The Weeknd</p></li>
+      <li><a class="rec" href="assets/audio/The Host.mp3" target="_blank" rel="noopener" data-todo="song link 5" aria-label="Listen: Echoes of Silence, The Weeknd"><span class="disc" aria-hidden="true"></span><img class="cov" src="assets/img/cover5.jpg" alt="Album cover: Echoes of Silence" style="object-position:50% 50%" loading="lazy" decoding="async"></a><p class="cap"><b>Echoes of Silence</b><br>The Weeknd</p></li>
+    <li><a class="rec" href="assets/audio/Congradulations.mp3" target="_blank" rel="noopener" data-todo="song link 6" aria-label="Listen: The Divine Feminine, Mac Miller"><span class="disc" aria-hidden="true"></span><img class="cov" src="assets/img/cover6.jpg" alt="Album cover: The Divine Feminine" style="object-position:50% 50%" loading="lazy" decoding="async"></a><p class="cap"><b>The Divine Feminine</b><br>Mac Miller</p></li>
+    </ul>
+</main>
+<footer class="pager"><a href="index.html" data-fade>back</a><span>page <b>2</b> of 4</span><a href="poem.html" data-fade>next</a></footer>
+</div>
+<script src="js/stars.js" defer></script><script src="js/music.js" defer></script><script src="js/main.js" defer></script>
+<script>document.querySelectorAll('.rec').forEach(a=>a.addEventListener('click',e=>{if(a.getAttribute('href')==='#')e.preventDefault()}))</script>
+</body></html>

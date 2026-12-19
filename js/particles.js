@@ -10,7 +10,7 @@ window.Particles=(()=>{
     layer.appendChild(p);live++;return p;
   };
   const done=(a,p)=>{a.onfinish=()=>{p.remove();live--;};};
-  const colour=()=>Math.random()>.35?'#E9A4BD':'#C65383';
+  const colour=()=>Math.random()>.35?'#D9A3A8':'#7A0000';
   function burst(x,y,count=18){
     if(reduce.matches)return;
     for(let i=0;i<count&&live<MAX;i++){
@@ -27,7 +27,7 @@ window.Particles=(()=>{
   }
   function drift(){
     if(reduce.matches||live>=MAX||document.hidden)return;
-    const p=make(Math.random()*innerWidth,-20,8+Math.random()*6,'#E9A4BD');
+    const p=make(Math.random()*innerWidth,-20,8+Math.random()*6,'#D9A3A8');
     const sway=(Math.random()-.5)*160;
     done(p.animate([
       {transform:'translate(0,0) rotate(0deg)',opacity:0},

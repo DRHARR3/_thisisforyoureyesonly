@@ -12,7 +12,7 @@
 .petal .ln{animation:draw 2.8s ease-in-out calc(var(--d) - .3s) backwards}
 .petal .rd{stroke-width:.7;stroke-opacity:.55}
 .petal .pf{animation:fillin 2.2s ease calc(var(--d) + 1s) backwards}
-.ring{fill:none;stroke:#E9A4BD;stroke-opacity:.4;stroke-width:.9;stroke-dasharray:1 8;animation:ringin 2.5s ease 4.6s backwards,spin 120s linear 4.6s infinite}
+.ring{fill:none;stroke:#7A0000;stroke-opacity:.4;stroke-width:.9;stroke-dasharray:1 8;animation:ringin 2.5s ease 4.6s backwards,spin 120s linear 4.6s infinite}
 .ring.b{stroke-dasharray:36 150;animation:ringin 2.5s ease 4.8s backwards,spin 90s linear 4.8s infinite reverse}
 .core-ln{animation:draw 1.6s ease 4.2s backwards}
 .core-dot{animation:ringin 1.6s ease 5s backwards}

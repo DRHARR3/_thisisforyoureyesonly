@@ -11,11 +11,11 @@
   const layer=document.getElementById('star-layer'),note=document.getElementById('star-note');
   if(!layer||!note)return;
   const msgs=[
-    'Some people make ordinary days extraordinary.',
-    'The world is a little brighter with you in it.',
-    'May this year bring you beautiful surprises.',
-    'Your light reaches further than you know.',
-    'Somewhere, a star is glad you were born.'
+    'Keep being you, I love you.',
+    'You are the sun, and the stars',
+    'I envy the rain, as it has the ability to conenect two places in the sky',
+    'You make the quiet feel like home.',
+    'Your smile illuminates all spaces'
   ];
   const pos=[[7,30],[90,26],[12,70],[88,66],[30,90]];
   let timer;
